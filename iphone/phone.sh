@@ -12,7 +12,7 @@
 
 DIR="${MILK_DIR:-/var/mobile/.milk-scrobbler}"
 DB="${MILK_DB:-/var/mobile/Media/iTunes_Control/iTunes/MediaLibrary.sqlitedb}"
-EVERY="${MILK_EVERY:-15}"
+EVERY="${MILK_EVERY:-60}"
 APPLE_EPOCH=978307200 # the library counts seconds from 2001-01-01
 TAB="$(printf '\t')"
 
