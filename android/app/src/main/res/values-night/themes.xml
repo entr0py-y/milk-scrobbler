@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Milk" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:colorAccent">#AA8970</item>
+        <item name="android:windowBackground">@color/paper</item>
+        <item name="android:statusBarColor">@color/paper</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <color name="paper">#1A1A1A</color>
+</resources>
