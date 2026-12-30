@@ -26,13 +26,4 @@ sed -e "s#__BIN__#$DIR/milk-scrobbler#" -e "s#__LOG__#$HOME/Library/Logs/milk-sc
   monster.sylk.milk-scrobbler.plist > "$AGENT"
 launchctl bootout "gui/$(id -u)/$LABEL" 2>/dev/null || true
 launchctl bootstrap "gui/$(id -u)" "$AGENT"
-
-# Also sends the "Heavy Rotation" playlist to the site every 30 minutes.
-cp heavy-rotation.sh "$DIR/heavy-rotation.sh"
-HR=monster.sylk.milk-heavy-rotation
-HR_AGENT="$HOME/Library/LaunchAgents/$HR.plist"
-sed -e "s#__SCRIPT__#$DIR/heavy-rotation.sh#" -e "s#__LOG__#$HOME/Library/Logs/milk-heavy-rotation.log#" \
-  "$HR.plist" > "$HR_AGENT"
-launchctl bootout "gui/$(id -u)/$HR" 2>/dev/null || true
-launchctl bootstrap "gui/$(id -u)" "$HR_AGENT"
-echo "installed; logs: ~/Library/Logs/milk-scrobbler.log, ~/Library/Logs/milk-heavy-rotation.log"
+echo "installed; log: ~/Library/Logs/milk-scrobbler.log"
